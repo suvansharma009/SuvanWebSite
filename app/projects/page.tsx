@@ -32,6 +32,22 @@ export default function ProjectsPage() {
                 {project.tech.join(" · ")}
               </p>
             ) : null}
+            {project.appStore ? (
+              <div className="mt-4 rounded-lg border border-[var(--color-ink)]/15 p-4">
+                <h3 className="text-sm font-semibold text-[var(--color-ink)]">
+                  Now available on the App Store
+                </h3>
+                <p className="mt-1 text-sm">{project.appStore.description}</p>
+                <a
+                  href={project.appStore.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-block text-sm font-medium text-[var(--color-ink)] underline underline-offset-4"
+                >
+                  Download on the App Store
+                </a>
+              </div>
+            ) : null}
             {project.link ? (
               <a
                 href={project.link}
