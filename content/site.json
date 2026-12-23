@@ -54,6 +54,10 @@
       "description": "A Flutter/Dart mobile app focused on teen mental health support and resources. Designed UI/UX, navigation, and backend logic, with features to guide users toward helpful resources and solutions.",
       "link": "https://www.youtube.com/watch?v=bgGIU7oZCU0",
       "Link" : "https://github.com/Suvan-Sharma/NextStep-Life-Unblocked",
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/nextstep-life-unblocked/id6772776710",
+        "description": "NextStep: Life Unblocked is officially published on Apple's App Store. Visit its App Store page to learn more and download it."
+      },
       "tech": ["Flutter", "Dart"],
       "images": [
         {

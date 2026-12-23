@@ -14,6 +14,11 @@ export type ProjectItem = {
   /** Optional subtitle shown on the Projects page when set. */
   Role?: string;
   link: string;
+  /** Optional App Store listing, shown as a download callout on the Projects page. */
+  appStore?: {
+    url: string;
+    description: string;
+  };
   tech: string[];
   /** Paths under `public/` (e.g. `/projects/foo.png`) or full image URLs. */
   images?: GalleryImage[];
@@ -79,7 +84,7 @@ export function getProfileContextForAI(): string {
     "Projects:",
     ...s.projects.map(
       (p) =>
-        `  - ${p.title}${p.Role ? ` [${p.Role}]` : ""}: ${p.description}${p.link ? ` (link: ${p.link})` : ""}. Tech: ${p.tech.join(", ")}`,
+        `  - ${p.title}${p.Role ? ` [${p.Role}]` : ""}: ${p.description}${p.link ? ` (link: ${p.link})` : ""}${p.appStore ? ` (App Store: ${p.appStore.url})` : ""}. Tech: ${p.tech.join(", ")}`,
     ),
     "Hobbies:",
     ...s.hobbies.map((h) => `  - ${h.title}: ${h.description}`),
